@@ -1,13 +1,11 @@
-# Sparheld.shop (V1.1)
+# Sparheld.shop (V1.2)
 
-German-language consumer comparison and smart-shopping editorial website (`https://sparheld.shop`), upgraded per Awin Publisher pre-application audit.
+German-language consumer comparison and smart-shopping editorial website (`https://sparheld.shop`), refined for Awin Publisher application accuracy and transparency.
 
-## V1.1 Highlights
+## V1.2 Fixes (Addressing Final Audit)
 
-- **3 Commercial Product & Merchant Comparison Guides** with verified Dec 2026 EUR pricing, pros/cons, decision verdicts, and transparent official merchant links:
-  - `ratgeber/passwortmanager-vergleich.html` (Bitwarden, 1Password, Proton Pass)
-  - `ratgeber/smart-home-produkte-vergleich.html` (SwitchBot Bot, SwitchBot Curtain 3, Eve Energy)
-  - `ratgeber/software-anbieter-vergleich.html` (Abelssoft, Ashampoo, Paragon Software)
-- **9 Refined Consumer Guides** across 3 verticals (`Alltag & Verträge`, `Technik & Software`, `Shopping & Ratgeber`) with authoritative German references (Verbraucherzentrale, Bundesnetzagentur, BSI, BGB/PAngV) and corrected legal precision.
-- **12 Unique Per-Article SVG Covers** (`assets/art-*.svg`) + unified 3-column footer + recalculated realistic reading times + transparent single-operator editorial attribution (`Wei Li`).
-- **Strengthened Compliance Pages**: `impressum.html` (§ 5 DDG, § 18 Abs. 2 MStV, § 36 VSBG), `datenschutz.html` (DSGVO, Nginx hosting, Cloudflare CDN/DNS/Email Routing, CMP roadmap, Affiliate network disclosure), `affiliate-hinweis.html` (editorial links vs. partner links, editorial independence).
+- **Verified Currency & Pricing Precision** (`ratgeber/passwortmanager-vergleich.html`): Bitwarden (`$19.80/yr` Premium, `$47.88/yr` Families in USD + tax), 1Password (USD/EU billing, 14-day trial), Proton Pass (Free with 2 vaults / 10 aliases; Pass Plus first-year promo vs. renewal clearly separated).
+- **Exact Smart-Home Pricing & Compatibility** (`ratgeber/smart-home-produkte-vergleich.html`): SwitchBot Curtain 3 (`UVP €89.99`, Rod/U-Rail, single motor without Hub), SwitchBot Bot (`UVP €29.99`), Eve Energy (`UVP €49.99`) with verified Matter Controller + Thread Border Router device models.
+- **True Same-Category Software Comparison** (`ratgeber/software-anbieter-vergleich.html`): Windows backup & disk management comparison (Ashampoo Backup Pro, Paragon Hard Disk Manager with both Perpetual & Subscription options, Abelssoft Windows tools).
+- **Transparent Methodology**: Replaced lab-testing phrasing (`Praxis-Check`) with `Herstellerdaten- & Funktionsvergleich` and explicit editorial notice (`kein eigenes Testlabor`).
+- **Verified Privacy & Hosting Alignment** (`datenschutz.html`): Matches live Nginx VPS + Cloudflare CDN/DNS/Email Routing deployment with log rotation notice and CMP roadmap.
